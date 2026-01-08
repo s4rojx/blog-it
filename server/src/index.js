@@ -29,7 +29,7 @@ app.use(helmet());
 
 const allowedOrigins = process.env.ALLOWED_ORIGINS 
   ? process.env.ALLOWED_ORIGINS.split(',')
-  : ['http://localhost:5173', 'http://localhost:3000'];
+  : ['http://localhost:5173', 'http://localhost:3000', 'https://blog-it-nrp8.onrender.com','https://blog-it-rohz.vercel.app'];
 
 app.use(cors({
   origin: function(origin, callback) {
